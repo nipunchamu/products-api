@@ -21,7 +21,7 @@ public class ProductController {
 
     @GetMapping("/products/{id}")
     public Product getProductById(@PathVariable Long id) {
-        return productService.getProductById(id).orElse(null);
+        return productService.findById(id);
     }
 
     // Product is abstract now, so Jackson needs a concrete type for the JSON body

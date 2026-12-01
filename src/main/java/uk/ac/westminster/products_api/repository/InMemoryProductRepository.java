@@ -1,4 +1,5 @@
 package uk.ac.westminster.products_api.repository;
+import org.springframework.context.annotation.Primary;
 import org.springframework.stereotype.Repository;
 import uk.ac.westminster.products_api.DigitalProduct;
 import uk.ac.westminster.products_api.PhysicalProduct;
@@ -11,6 +12,7 @@ import java.util.Map;
 import java.util.Optional;
 
 @Repository
+@Primary
 public class InMemoryProductRepository implements ProductRepository {
 
     private final Map<Long, Product> store = new HashMap<>();
